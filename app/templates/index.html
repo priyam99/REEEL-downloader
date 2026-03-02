@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Instagram Reel Downloader</title>
+    <link rel="stylesheet" href="/static/style.css" />
+  </head>
+  <body>
+    <main class="container">
+      <section class="card">
+        <h1>Instagram Reel Downloader</h1>
+        <p class="subtitle">Download only public reels or content you own.</p>
+
+        <form id="download-form">
+          <label for="reel-url">Instagram Reel URL</label>
+          <input
+            id="reel-url"
+            name="url"
+            type="url"
+            placeholder="https://www.instagram.com/reel/..."
+            required
+          />
+          <button id="submit-btn" type="submit">Process Reel</button>
+        </form>
+
+        <div id="loader" class="loader hidden"></div>
+        <p id="message" class="message"></p>
+        <a id="download-link" class="download-link hidden" href="#" download>Download Reel</a>
+
+        <p class="disclaimer">
+          Disclaimer: You are responsible for ensuring you have rights to download content.
+          This tool must only be used for publicly accessible reels or content you own, in
+          compliance with Instagram Terms of Service and copyright law.
+        </p>
+      </section>
+    </main>
+    <script src="/static/app.js"></script>
+  </body>
+</html>
